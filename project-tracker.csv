@@ -1,0 +1,13 @@
+Ma_nhiem_vu,Nhiem_vu,Trang_thai,Uu_tien,Ghi_chu
+VT05.02.01,Chot cau truc va sitemap,Hoan thanh,Cao,Trang chu; gioi thieu; tru cot tri thuc; thu vien; ket noi
+VT05.02.02,Thiet ke giao dien responsive,Hoan thanh,Cao,Giao dien desktop va mobile; mau den trang do cam
+VT05.02.03,Lap trinh tuong tac co ban,Hoan thanh,Cao,Menu mobile; tim kiem; loc thu vien; form mailto
+VT05.02.04,Bien tap va thay noi dung mau bang noi dung chinh thuc,Cho xu ly,Cao,Can duyet bai viet va thong tin thuong hieu
+VT05.02.05,Xac nhan email lien he va kenh mang xa hoi,Cho xu ly,Cao,Email trong ban mau la placeholder; can email that va URL kenh chinh thuc
+VT05.02.06,Chon ten mien va hosting,Da chot ten mien; cho dang ky va chon hosting,Cao,Ten mien muc tieu vantruongknowledge.vn; chua xac nhan WHOIS hoac dang ky; de xuat GitHub Pages
+VT05.02.07,Bo sung chinh sach quyen rieng tu va dieu khoan,Cho xu ly,Trung binh,Can hoan thien truoc khi thu thap du lieu
+VT05.02.08,Kiem thu tren thiet bi va trinh duyet thuc te,Cho xu ly,Cao,Da kiem tra cu phap; can kiem thu giao dien thuc te
+VT05.02.09,Trien khai website chinh thuc,Cho xu ly,Cao,Phu thuoc dang ky ten mien; repository GitHub; DNS; HTTPS; noi dung va duyet cuoi
+VT05.02.10,Tao repository va dua ma nguon len GitHub,Cho xu ly,Cao,Can tai khoan GitHub va repository; co the dung plugin GitHub sau khi ket noi
+VT05.02.11,Cau hinh DNS cho ten mien rieng,Cho xu ly,Cao,Can dang ky ten mien thanh cong va ten tai khoan GitHub de tao CNAME www
+VT05.02.12,Bat HTTPS va kiem tra ban cong khai,Cho xu ly,Cao,Cho DNS cap nhat va GitHub cap chung chi TLS
