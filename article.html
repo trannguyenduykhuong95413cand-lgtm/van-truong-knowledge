@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta name="description" content="Đọc bài viết trong Thư viện tri thức Vân Trường Knowledge.">
+  <title>Bài viết | Vân Trường Knowledge</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">VÂN TRƯỜNG KNOWLEDGE <span>·</span> TRI THỨC TẠO GIÁ TRỊ – CÔNG NGHỆ KẾT NỐI TƯƠNG LAI</div>
+  <header class="site-header">
+    <a class="brand" href="index.html#home" aria-label="Vân Trường Knowledge - Trang chủ">
+      <span class="brand-mark">VT</span>
+      <span class="brand-name"><strong>VÂN TRƯỜNG</strong><small>云 場 <i>|</i> KNOWLEDGE</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Điều hướng chính">
+      <a href="index.html#home">Trang chủ</a><a href="index.html#about">Giới thiệu</a><a href="index.html#pillars">Trụ cột tri thức</a><a href="index.html#library">Thư viện</a><a href="index.html#contact" class="nav-cta">Kết nối <span>↗</span></a>
+    </nav>
+  </header>
+  <main class="article-detail" id="articleDetail"></main>
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html#home"><span class="brand-mark">VT</span><span class="brand-name"><strong>VÂN TRƯỜNG</strong><small>云 場 <i>|</i> KNOWLEDGE</small></span></a><p>Tri thức tạo giá trị – Công nghệ kết nối tương lai.</p><div class="footer-bottom"><span>© <span id="year"></span> VÂN TRƯỜNG KNOWLEDGE</span><a href="index.html#library">Về Thư viện ↑</a><span>THINK · CREATE · GROW</span></div></footer>
+  <script>
+    const articles = {
+      'nhan-thuc-cam-xuc': {
+        category: 'TƯ DUY & TRIẾT LÝ', time: '05 PHÚT ĐỌC',
+        title: 'Làm chủ cảm xúc bắt đầu từ nhận thức',
+        summary: 'Nhận diện điều đang diễn ra bên trong trước khi lựa chọn cách phản hồi với thế giới bên ngoài.'
+      },
+      'ai-cong-su-tu-duy': {
+        category: 'TRÍ TUỆ NHÂN TẠO', time: '07 PHÚT ĐỌC',
+        title: 'Sử dụng AI như một cộng sự tư duy',
+        summary: 'Từ đặt câu hỏi đến kiểm chứng kết quả: cách cộng tác với AI có trách nhiệm và hiệu quả.'
+      },
+      'bao-ve-du-lieu-ca-nhan': {
+        category: 'CÔNG NGHỆ & AN NINH SỐ', time: '06 PHÚT ĐỌC',
+        title: 'Những nguyên tắc cơ bản để bảo vệ dữ liệu cá nhân',
+        summary: 'Những thói quen nhỏ giúp giảm rủi ro khi học tập, giao tiếp và làm việc trên môi trường số.'
+      }
+    };
+    const esc = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+    const article = articles[new URLSearchParams(location.search).get('id')];
+    const main = document.getElementById('articleDetail');
+    if (article) {
+      document.title = `${article.title} | Vân Trường Knowledge`;
+      main.innerHTML = `<a class="article-back" href="index.html#library"><span>←</span> Quay lại Thư viện</a><div class="section-kicker">THƯ VIỆN TRI THỨC</div><h1>${esc(article.title)}</h1><div class="article-meta"><span>${esc(article.category)}</span><span>${esc(article.time)}</span></div><p class="article-summary">${esc(article.summary)}</p><div class="article-notice"><strong>Nội dung bài viết đầy đủ đang được biên soạn.</strong><br>Hiện nguồn website mới có phần giới thiệu ngắn ở thẻ bài viết. Trang này giữ nguyên phần nội dung sẵn có và sẽ được cập nhật khi có bản bài viết hoàn chỉnh.</div><div class="article-detail-actions"><a class="button button-primary" href="index.html#contact">Gửi góp ý <span>↗</span></a><a class="text-link" href="index.html#library">Quay lại Thư viện</a></div>`;
+    } else {
+      document.title = 'Không tìm thấy bài viết | Vân Trường Knowledge';
+      main.innerHTML = `<a class="article-back" href="index.html#library"><span>←</span> Quay lại Thư viện</a><div class="section-kicker">THƯ VIỆN TRI THỨC</div><h1>Không tìm thấy bài viết</h1><p class="article-summary">Đường dẫn bài viết không hợp lệ hoặc nội dung chưa có trong thư viện.</p><a class="button button-primary" href="index.html#library">Về Thư viện</a>`;
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
