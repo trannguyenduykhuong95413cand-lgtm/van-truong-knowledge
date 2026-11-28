@@ -50,6 +50,6 @@ document.getElementById('contactForm')?.addEventListener('submit', event => {
   const body = encodeURIComponent(`Họ và tên: ${data.get('name')}\nEmail: ${data.get('email')}\n\nNội dung:\n${data.get('message')}`);
   const note = document.getElementById('formNote');
   // Replace this address with the brand's official contact email before publishing.
-  window.location.href = `mailto:hello@vantruongknowledge.vn?subject=${subject}&body=${body}`;
+  window.location.href = `mailto:vantruongknowledge.vn@gmail.com?subject=${subject}&body=${body}`;
   if (note) note.textContent = 'Đã yêu cầu mở ứng dụng email. Hãy kiểm tra địa chỉ người nhận trước khi gửi.';
 });
