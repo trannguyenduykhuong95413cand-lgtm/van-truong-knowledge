@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 720" role="img" aria-labelledby="title desc">
+  <title id="title">Hành trình phát triển tư duy qua các độ tuổi</title>
+  <desc id="desc">Đồ họa đường cong liên tục kết nối bảy giai đoạn: sơ sinh đến hai tuổi, hai đến sáu tuổi, sáu đến mười một tuổi, mười hai đến mười tám tuổi, mười tám đến hai mươi lăm tuổi, tuổi trưởng thành và tuổi lớn hơn. Tư duy tiếp tục thay đổi trong suốt cuộc đời.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211416"/><stop offset=".55" stop-color="#121317"/><stop offset="1" stop-color="#192126"/></linearGradient>
+    <linearGradient id="path" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#f14a42"/><stop offset=".5" stop-color="#ff9b5f"/><stop offset="1" stop-color="#79c8ce"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ff7955" stop-opacity=".35"/><stop offset="1" stop-color="#ff7955" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1400" height="720" rx="28" fill="url(#bg)"/>
+  <circle cx="255" cy="400" r="250" fill="url(#glow)"/><circle cx="1120" cy="300" r="240" fill="#54aeb8" opacity=".055"/>
+  <g stroke="#ffffff" stroke-opacity=".055"><path d="M80 150H1320M80 260H1320M80 370H1320M80 480H1320M80 590H1320"/><path d="M150 115V620M330 115V620M510 115V620M690 115V620M870 115V620M1050 115V620M1230 115V620"/></g>
+  <text x="100" y="83" fill="#cfaaa2" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">TƯ DUY KHÔNG NGỪNG TRƯỞNG THÀNH</text>
+  <text x="100" y="125" fill="#f4f2ef" font-family="Arial,sans-serif" font-size="30" font-weight="700">Một hành trình liên tục, mỗi người một nhịp riêng</text>
+  <path d="M120 505 C180 478 220 476 285 450 S385 398 465 420 S570 365 645 340 S750 332 825 294 S930 260 1005 240 S1105 198 1180 185 S1260 174 1300 145" fill="none" stroke="#ffffff" stroke-opacity=".1" stroke-width="14" stroke-linecap="round"/>
+  <path d="M120 505 C180 478 220 476 285 450 S385 398 465 420 S570 365 645 340 S750 332 825 294 S930 260 1005 240 S1105 198 1180 185 S1260 174 1300 145" fill="none" stroke="url(#path)" stroke-width="5" stroke-linecap="round"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(145 494)"><circle r="25" fill="#2b191a" stroke="#f05c4e" stroke-width="2"/><circle r="7" fill="#ff7458"/><text y="72" fill="#f4f2ef" font-size="17" font-weight="700">Sơ sinh</text><text y="98" fill="#a9a2a1" font-size="14">– 2 tuổi</text><text y="126" fill="#d38c79" font-size="12" letter-spacing="1">GẮN KẾT</text></g>
+    <g transform="translate(330 433)"><circle r="25" fill="#2b1c1a" stroke="#f47b53" stroke-width="2"/><circle r="7" fill="#ff9a5e"/><text y="72" fill="#f4f2ef" font-size="17" font-weight="700">Khám phá</text><text y="98" fill="#a9a2a1" font-size="14">2–6 tuổi</text><text y="126" fill="#d9a07c" font-size="12" letter-spacing="1">NGÔN NGỮ</text></g>
+    <g transform="translate(515 405)"><circle r="25" fill="#29201b" stroke="#f5a45d" stroke-width="2"/><circle r="7" fill="#ffb66c"/><text y="72" fill="#f4f2ef" font-size="17" font-weight="700">Kỹ năng</text><text y="98" fill="#a9a2a1" font-size="14">6–11 tuổi</text><text y="126" fill="#dcaa76" font-size="12" letter-spacing="1">LẬP LUẬN</text></g>
+    <g transform="translate(700 327)"><circle r="25" fill="#29211d" stroke="#f6b56e" stroke-width="2"/><circle r="7" fill="#ffc678"/><text y="72" fill="#f4f2ef" font-size="17" font-weight="700">Bản sắc</text><text y="98" fill="#a9a2a1" font-size="14">12–18 tuổi</text><text y="126" fill="#e2b982" font-size="12" letter-spacing="1">GÓC NHÌN</text></g>
+    <g transform="translate(885 282)"><circle r="25" fill="#22221f" stroke="#c7b878" stroke-width="2"/><circle r="7" fill="#e6d18a"/><text y="72" fill="#f4f2ef" font-size="17" font-weight="700">Tự định hướng</text><text y="98" fill="#a9a2a1" font-size="14">18–25 tuổi</text><text y="126" fill="#d6c88b" font-size="12" letter-spacing="1">THỬ NGHIỆM</text></g>
+    <g transform="translate(1070 220)"><circle r="25" fill="#1e2220" stroke="#9bbd89" stroke-width="2"/><circle r="7" fill="#b3d498"/><text y="72" fill="#f4f2ef" font-size="17" font-weight="700">Tích lũy</text><text y="98" fill="#a9a2a1" font-size="14">Trưởng thành</text><text y="126" fill="#b9cd9d" font-size="12" letter-spacing="1">ĐIỀU CHỈNH</text></g>
+    <g transform="translate(1250 163)"><circle r="25" fill="#1b2428" stroke="#6fc1c8" stroke-width="2"/><circle r="7" fill="#8bd5d5"/><text y="72" fill="#f4f2ef" font-size="17" font-weight="700">Ý nghĩa</text><text y="98" fill="#a9a2a1" font-size="14">Tuổi lớn hơn</text><text y="126" fill="#91c9cc" font-size="12" letter-spacing="1">CHIA SẺ</text></g>
+  </g>
+  <path d="M105 640H1295" stroke="#ffffff" stroke-opacity=".14"/>
+  <text x="105" y="678" fill="#a8a1a0" font-family="Arial,sans-serif" font-size="15">Các mốc chỉ mang tính khái quát · phát triển chịu ảnh hưởng bởi trải nghiệm, môi trường và cơ hội học tập</text>
+</svg>
