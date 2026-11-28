@@ -15,3 +15,8 @@
 
 /* Article search: clear, visible and easy to use */
 .library-search-heading{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin:0 0 12px}.library-search-heading p{margin:0;color:#8f8988;font-size:11px}.library-tools#articleSearch{padding:16px 18px;background:linear-gradient(110deg,#161416,#111114);border:1px solid #302b2e;margin-bottom:30px}#articleSearch .search-box{width:min(510px,100%);padding:10px 12px;border:1px solid #494044;background:#0d0c0e;transition:border-color .2s,box-shadow .2s}#articleSearch .search-box:focus-within{border-color:#a95449;box-shadow:0 0 0 3px #a954491a}#articleSearch .search-box span{font-size:24px;line-height:1}#articleSearch .search-box input{font-size:13px}#articleSearch .search-box input::placeholder{color:#817b7b}.search-clear{border:0;background:transparent;color:#bdb5b3;font-size:21px;line-height:1;cursor:pointer;padding:2px 5px}.search-clear:hover{color:#fff}@media(max-width:900px){.main-nav{gap:20px}}@media(max-width:650px){.library-search-heading{align-items:flex-start;flex-direction:column;gap:2px}.library-tools#articleSearch{padding:13px;margin-bottom:22px}#articleSearch .search-box{width:100%}}
+
+
+/* User-provided brand logo in the top navigation */
+.site-header .brand-logo{display:block;width:128px;height:82px;object-fit:contain;object-position:center;background:#050505}
+@media(max-width:650px){.site-header .brand-logo{width:96px;height:64px}}
