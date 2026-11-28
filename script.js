@@ -15,14 +15,19 @@ mainNav?.querySelectorAll('a').forEach(link => link.addEventListener('click', ()
 const filters = [...document.querySelectorAll('.filter')];
 const cards = [...document.querySelectorAll('.article-card')];
 const searchInput = document.getElementById('searchInput');
+const searchClear = document.getElementById('searchClear');
 const emptyState = document.getElementById('emptyState');
 let activeFilter = 'all';
+function normalizeSearch(value) {
+  return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLocaleLowerCase('vi');
+}
 function updateArticles() {
-  const term = (searchInput?.value || '').trim().toLocaleLowerCase('vi');
+  const term = normalizeSearch(searchInput?.value || '').trim();
+  if (searchClear) searchClear.hidden = !term;
   let visible = 0;
   cards.forEach(card => {
     const categoryMatch = activeFilter === 'all' || card.dataset.category === activeFilter;
-    const text = `${card.dataset.title || ''} ${card.textContent}`.toLocaleLowerCase('vi');
+    const text = normalizeSearch(`${card.dataset.title || ''} ${card.textContent}`);
     const searchMatch = !term || text.includes(term);
     const show = categoryMatch && searchMatch;
     card.hidden = !show;
@@ -36,6 +41,15 @@ filters.forEach(button => button.addEventListener('click', () => {
   updateArticles();
 }));
 searchInput?.addEventListener('input', updateArticles);
+searchClear?.addEventListener('click', () => {
+  if (!searchInput) return;
+  searchInput.value = '';
+  updateArticles();
+  searchInput.focus();
+});
+document.querySelector('a[href="#articleSearch"]')?.addEventListener('click', () => {
+  window.setTimeout(() => searchInput?.focus(), 350);
+});
 document.querySelectorAll('[data-filter-link]').forEach(link => link.addEventListener('click', () => {
   activeFilter = link.dataset.filterLink;
   filters.forEach(item => item.classList.toggle('active', item.dataset.filter === activeFilter));
